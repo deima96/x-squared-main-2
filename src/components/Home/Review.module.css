@@ -1,0 +1,458 @@
+.review {
+    background: #4E2520;
+    padding: 6rem 0 12rem 0;
+    position: relative;
+    overflow: hidden;
+    margin-top: -20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.reviewHeader {
+    margin-bottom: 4rem;
+}
+
+.sectionTitle {
+    font-family: 'MontserratRegular';
+    color: #F3793C;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin: 0 0 1rem 0;
+    position: relative;
+    display: inline-block;
+}
+
+.sectionTitle::after {
+    content: '';
+    position: absolute;
+    left: 100%;
+    top: 70%;
+    transform: translateY(-50%);
+    width: 200px;
+    height: 1px;
+    background-color: #F3793C;
+    margin-left: 0;
+}
+
+.sectionSubtitle {
+    color: #FFFFF3;
+    font-size: 1rem;
+    font-weight: 300;
+    margin: 0;
+    opacity: 0.9;
+    font-family: 'MontserratRegular';
+}
+
+.reviewContent {
+    position: relative;
+    margin: 0 auto;
+}
+
+.navArrow {
+    font-family: 'MontserratRegular';
+    position: absolute;
+    top: 50%;
+    background: transparent;
+    border: none;
+    color: #F3793C;
+    font-size: 3rem;
+    cursor: pointer;
+    padding: 0;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    border-radius: 50%;
+    z-index: 20;
+}
+
+.prevArrow {
+    right: -3rem;
+}
+
+.nextArrow {
+    left: -3rem;
+}
+
+.rightBtn {
+    transform: rotate(180deg);
+}
+
+.reviewMain {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 100%;
+}
+
+.reviewImage {
+    width: 100%;
+    height: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.reviewImg {
+    object-fit: cover;
+    width: 70%;
+    height: auto;
+    display: block;
+}
+
+.testimonialCard {
+    position: absolute;
+    max-width: 700px;
+    right: 0;
+    width: fit-content;
+        background: linear-gradient(90deg, rgba(243, 121, 60, 0.85) 60%, rgba(243, 121, 60, 0) 100%);
+    backdrop-filter: blur(10px);
+    padding: 2.5rem;
+    z-index: 10;
+}
+
+.projectName {
+    font-family: 'MontserratSemiBold', 'Montserrat', sans-serif;
+    color: #FFFFFF;
+    font-size: 2.25rem;
+    line-height: 1.1;
+    font-weight: 600;
+    margin: 0;
+}
+
+.projectTagline {
+    display: block;
+    font-family: 'Montserrat', 'MontserratRegular', sans-serif;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1rem;
+    font-weight: 300;
+    letter-spacing: 0.02em;
+    margin: 0.5rem 0 1.75rem 0;
+}
+
+.quoteText {
+    font-family: 'Montserrat', 'MontserratRegular', sans-serif;
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0 0 1.25rem 0;
+    font-weight: 300;
+}
+
+.projectBody {
+    font-family: 'Montserrat', 'MontserratRegular', sans-serif;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    font-weight: 300;
+    margin: 0;
+}
+
+.customerInfo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.customerAvatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.avatarImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.customerDetails {
+    flex: 1;
+}
+
+.customerName {
+    font-family: 'Montserrat', 'MontserratRegular', sans-serif;
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 0.25rem 0;
+}
+
+.customerPosition {
+    font-family: 'Montserrat', 'MontserratRegular', sans-serif;
+    color: #FFFFFF;
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin: 0;
+}
+
+.bottomLines {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.thickLine {
+    width: 100%;
+    height: 4px;
+    background-color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.thinLine {
+    width: 100%;
+    height: 1px;
+    background-color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+/* Media Queries */
+@media (max-width: 1200px) {
+    .testimonialCard {
+        right: 30px;
+        max-width: 350px;
+        width: 350px;
+        padding: 2rem;
+    }
+
+    .navArrow {
+        font-size: 2.5rem;
+        width: 50px;
+        height: 50px;
+    }
+
+    .prevArrow {
+        left: -60px;
+    }
+
+    .nextArrow {
+        right: -60px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .reviewMain {
+        height: 350px;
+    }
+
+    .reviewImage {
+        height: 350px;
+    }
+
+    .testimonialCard {
+        max-width: 320px;
+        width: 320px;
+        padding: 1.8rem;
+    }
+
+    .quoteText {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .testimonialCard {
+        position: relative;
+        top: 0;
+        right: 0;
+        width: 100%;
+        max-width: none;
+        margin-top: -40px;
+        margin-left: auto;
+        margin-right: auto;
+        z-index: 5;
+    }
+
+    .reviewImage {
+        height: 300px;
+    }
+
+    .reviewMain {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .navArrow {
+        top: 40%;
+    }
+}
+
+@media (max-width: 768px) {
+    .review {
+        padding: 3rem 0 6rem 0;
+    }
+
+    .container {
+        padding: 0 1.5rem;
+    }
+
+    .reviewHeader {
+        margin-bottom: 2rem;
+    }
+
+    .sectionTitle {
+        font-size: 1rem;
+        display: inline-block;
+        margin-bottom: 0.75rem;
+        letter-spacing: 1.5px;
+    }
+
+    .sectionTitle::after {
+        width: 150px;
+        top: 65%;
+        margin-left: 1rem;
+    }
+
+    .sectionSubtitle {
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+
+    .navArrow {
+        display: none;
+    }
+
+    .reviewMain {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .reviewImage {
+        width: 100%;
+        height: auto;
+    }
+
+    .reviewImg {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+
+    .testimonialCard {
+        position: relative;
+        width: 100%;
+        max-width: none;
+        right: 0;
+        padding: 2rem 1.5rem;
+        margin-top: 0;
+        background: rgba(255, 255, 255, 0.95);
+    }
+
+    .projectName {
+        color: #4E2520;
+        font-size: 1.6rem;
+    }
+
+    .projectTagline {
+        color: rgba(78, 37, 32, 0.8);
+        font-size: 0.85rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .quoteText {
+        font-size: 0.95rem;
+        margin-bottom: 1rem;
+        line-height: 1.6;
+        color: #4E2520;
+    }
+
+    .projectBody {
+        font-size: 0.85rem;
+        color: rgba(78, 37, 32, 0.85);
+    }
+
+    .customerInfo {
+        gap: 1rem;
+    }
+
+    .customerAvatar {
+        width: 55px;
+        height: 55px;
+    }
+
+    .customerName {
+        font-size: 1rem;
+    }
+
+    .customerPosition {
+        font-size: 0.85rem;
+    }
+
+    .bottomLines {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .review {
+        padding: 2.5rem 0 5rem 0;
+    }
+
+    .container {
+        padding: 0 1.25rem;
+    }
+
+    .reviewHeader {
+        margin-bottom: 1.5rem;
+    }
+
+    .sectionTitle {
+        font-size: 0.9rem;
+    }
+
+    .sectionTitle::after {
+        width: 120px;
+    }
+
+    .sectionSubtitle {
+        font-size: 0.8rem;
+    }
+
+    .testimonialCard {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .projectName {
+        font-size: 1.4rem;
+    }
+
+    .projectTagline {
+        font-size: 0.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .quoteText {
+        font-size: 0.9rem;
+        margin-bottom: 0.9rem;
+        color: #4E2520;
+    }
+
+    .projectBody {
+        font-size: 0.8rem;
+    }
+
+    .customerAvatar {
+        width: 50px;
+        height: 50px;
+    }
+
+    .customerName {
+        font-size: 0.95rem;
+    }
+
+    .customerPosition {
+        font-size: 0.8rem;
+    }
+}

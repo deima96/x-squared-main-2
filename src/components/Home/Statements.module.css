@@ -1,0 +1,349 @@
+.statements {
+    background: #FFFFF3;
+    padding: 5rem 0;
+    overflow: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.statementsHeader {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 4rem;
+}
+
+.sectionTitle {
+    font-family: 'MontserratRegular';
+    color: #4E2520;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.dividerLine {
+    flex: 0 0 200px;
+    height: 1px;
+    background-color: #4E2520;
+}
+
+.statementsNav {
+ position: relative;
+    display: flex;
+    gap: 2rem;
+    left: 1rem;
+    top: 3px;
+}
+
+
+.navItem {
+    font-family: 'MontserratRegular';
+    background: none;
+    border: none;
+    color: #f3793c;
+    font-size: 0.65rem;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    position: relative;
+    opacity: 0.5;
+    transition: all 0.3s ease;
+    padding: 0.5rem 0;
+    text-transform: uppercase;
+}
+.navItem:hover {
+    opacity: 0.8;
+}
+.navItem.active {
+    font-family: 'MontserratRegular';
+    font-size: .85rem;
+    opacity: 1;
+    color: #4E2520;
+    font-weight: 500;
+}
+
+.statementsContent {
+    position: relative;
+    width: 100%;
+}
+
+.landscapeContainer {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: left;
+}
+
+.landscapeImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.landscapeImg {
+    width: 100%;
+    height: 100%;
+    filter: brightness(0.95);
+}
+
+.landscapeImage::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: transparent;
+    pointer-events: none;
+}
+
+.statementOverlay {
+    position: absolute;
+    right: 2%;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 400px;
+    z-index: 2;
+}
+
+.statementTitle {
+    font-family: 'GystVariableLightItalic', serif;
+    font-size: 5rem;
+    font-weight: 300;
+    font-style: italic;
+    color: #4E2520;
+    margin: 0 0 2rem 0;
+    line-height: 0.9;
+    letter-spacing: -2px;
+    position: relative;
+    right: 20%;
+}
+
+.statementText {
+    font-family: 'MontserratRegular';
+    color: #4E2520;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 0 0 2.5rem 0;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+    opacity: 0.8;
+    text-align: left;
+}
+
+.arrowButton {
+    cursor: pointer;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.arrowButton img {
+    width: 4rem;
+    height: auto;
+}
+
+/* Hide mobile-only elements on desktop */
+.statementTitleMobile,
+.statementContentMobile {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .landscapeContainer {
+        height: 450px;
+    }
+
+    .landscapeImage {
+        width: 70%;
+    }
+
+    .statementOverlay {
+        right: 5%;
+        max-width: 350px;
+    }
+
+    .statementTitle {
+        font-size: 3.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .statements {
+        padding: 3rem 0;
+    }
+
+    .container {
+        padding: 0 1.5rem;
+    }
+
+    .statementsHeader {
+        flex-direction: row;
+        margin-bottom: 2.5rem;
+    }
+
+    .sectionTitle {
+        font-size: 1rem;
+        letter-spacing: 2px;
+    }
+
+    .dividerLine {
+        flex: 0 0 10rem;
+        margin-right: 1rem;
+    }
+
+    .statementsNav {
+        left: 0;
+        top: 0;
+        gap: 0.5rem;
+        margin-top: 0.25rem;
+    }
+
+    .navItem {
+        font-size: 0.55rem;
+        letter-spacing: 1px;
+    }
+
+    .navItem.active {
+        font-size: 0.7rem;
+    }
+
+    /* Mobile-only title above image */
+    .statementTitleMobile {
+        display: block;
+    font-family: 'GystVariableLightItalic', serif;
+        font-size: 3.5rem;
+        font-weight: 300;
+        font-style: italic;
+        color: #4E2520;
+        margin: 0 0 1.5rem 0;
+        line-height: 1;
+        letter-spacing: -1px;
+    }
+
+    .landscapeContainer {
+        height: auto;
+        position: relative;
+    }
+
+    .landscapeImage {
+        position: relative;
+        width: 100%;
+        height: auto;
+        clip-path: none;
+    }
+
+    .landscapeImg {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        display: block;
+    }
+
+    .landscapeImage::after {
+        display: none;
+    }
+
+    /* Hide desktop overlay on mobile */
+    .statementOverlay {
+        display: none;
+    }
+
+    /* Mobile content below image */
+    .statementContentMobile {
+        display: block;
+        margin-top: 1.5rem;
+    }
+
+    .statementTextMobile {
+        color: #4E2520;
+        font-size: 0.85rem;
+        line-height: 1.6;
+        margin: 0 0 1.5rem 0;
+        font-weight: 300;
+        letter-spacing: 0.3px;
+        opacity: 0.8;
+        text-align: left;
+    }
+
+    .arrowButtonMobile {
+        cursor: pointer;
+        display: inline-block;
+        transition: all 0.3s ease;
+    }
+
+    .arrowButtonMobile img {
+        width: 3rem;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .statements {
+        padding: 2.5rem 0;
+        overflow: visible;
+    }
+
+    .container {
+        padding: 0 0.9375rem;
+    }
+
+    .statementsHeader {
+        margin: 0 1.875rem 2rem;
+    }
+
+    .sectionTitle {
+        font-size: 0.7rem;
+        letter-spacing: 0.5px;
+    }
+
+    .dividerLine {
+        flex: 0 0 5rem;
+    }
+
+    .statementsNav {
+        gap: 0.3rem;
+        margin-top: 0.5rem;
+        left: 0;
+    }
+
+    .navItem {
+        font-size: 0.4rem;
+    }
+
+    .navItem.active {
+        font-size: 0.5rem;
+    }
+
+    .landscapeImage {
+        margin: 0 1.875rem;
+    }
+
+    .statementTitleMobile {
+        font-size: 3rem;
+        margin: 0 1.875rem 1.25rem;
+    }
+
+    .statementTextMobile {
+        font-size: 0.75rem;
+        line-height: 1.5;
+        margin: 0 1.875rem 1.25rem;
+    }
+
+    .arrowButtonMobile {
+        margin: 0 1.875rem;
+    }
+
+    .arrowButtonMobile img {
+        width: 40px;
+        height: 30px;
+    }
+}

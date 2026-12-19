@@ -1,0 +1,599 @@
+.projects {
+    background: #F3793C;
+    padding: 4rem 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    margin: 0 0px;
+    z-index: 10;
+}
+
+.projects::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.projectsContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.projectsHeader {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+    gap: 1rem;
+}
+
+.sectionLabel {
+    font-family: 'MontserratRegular';
+    color: #FFFFF3;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.headerLine {
+    position: absolute;
+    width: 200px;
+    height: 1px;
+    background: #ffffff;
+    top: 24px;
+}
+/* .slidingButton {
+  width: 24px;
+  height: 24px;
+} */
+.slidingBtnRight {
+  transform: rotate(180deg);
+}
+
+.projectsContent {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.projectInfo {
+    width: 100%;
+    order: -4;
+}
+
+.projectIntroContainer {
+    margin-bottom: 0.5rem;
+    order: -4;
+}
+
+.projectIntro {
+    font-family: 'MontserratRegular';
+    position: top;
+    max-width: 400px;
+    color: #4E2520;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin: -0.75rem 0 0 0;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+    text-align: left;
+}
+
+.projectShowcase {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    position: relative;
+    z-index: 5;
+}
+
+.projectShowcaseMobile {
+    display: none;
+    position: relative;
+    z-index: 5;
+}
+
+.projectShowcaseDesktop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    position: relative;
+    z-index: 5;
+    min-height: 200px;
+    background: transparent;
+}
+
+.projectTitle {
+    font-family: 'GystVariableLightItalic', serif;
+    font-size: 2.5rem;
+    font-weight: 300;
+    font-style: italic;
+    color: #FFFFF3;
+    margin: 0;
+    overflow: visible;
+    text-wrap: nowrap;
+    position: relative;
+    z-index: 10;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.projectDescription {
+    font-family: 'MontserratRegular';
+    position: relative;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    max-width: 100%;
+    text-align: left;
+}
+@media (max-width: 768px) {
+    .projectShowcaseDesktop {
+        gap: 12px;
+    }
+}
+
+
+.projectImageContainer {
+    order: 2;
+    position: relative;
+    overflow: hidden;
+    background: transparent;
+    padding: 3px;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 800px;
+}
+
+    
+.projectImage {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    min-height: 500px;
+    display: block;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+.navArrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: none;
+    z-index: 10;
+}
+
+.navArrow:hover {
+    transform: translateY(-50%);
+    opacity: 1;
+}
+
+.navPrev {
+    left: 0.7rem;
+    /* change here */
+}
+
+.navNext {
+    right: 0.5rem;
+}
+
+.projectDots {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    z-index: 10;
+    order: 3;
+    margin-top: 1rem;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.dot:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.dotActive {
+    background: #FFFFFF;
+    width: 24px;
+    border-radius: 4px;
+}
+
+/* Mobile Styles */
+@media (max-width: 639px) {
+    .projects {
+        padding: 3rem 1.5rem;
+        margin: 1rem 0;
+        border-radius: 15px;
+    }
+
+    .projectsContainer {
+        padding: 0 4%;
+    }
+
+    .projectsHeader {
+        margin-bottom: 1.5rem;
+    }
+
+    .sectionLabel {
+        font-size: 0.75rem;
+        letter-spacing: 1.5px;
+    }
+
+
+    .headerLine {
+        width: 130px;
+        top: 11px;
+        margin-left: 0.5rem;
+    }
+
+    .projectIntro {
+        position: relative;
+        max-width: 100%;
+        font-size: 0.8rem;
+        text-align: left;
+        margin-bottom: 1.5rem;
+        line-height: 1.5;
+    }
+
+    .projectIntroContainer {
+        margin-bottom: 1.5rem;
+    }
+
+    .projectsContent {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .projectInfo {
+        order: 1;
+    }
+
+    /* Hide desktop showcase on mobile */
+    .projectShowcaseDesktop {
+        display: none;
+    }
+
+    /* Show mobile showcase after image */
+    .projectShowcaseMobile {
+        display: flex;
+        order: 3;
+        align-items: flex-start;
+        text-align: left;
+        margin-bottom: 0;
+        margin-top: 1.5rem;
+    }
+
+    .projectImageContainer {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        order: 2;
+    }
+
+    .projectImage {
+        border-radius: 0 !important;
+    }
+
+    .projectTitle {
+        font-size: 3.5rem;
+        margin-bottom: 1rem;
+        text-wrap: wrap;
+        line-height: 1;
+        letter-spacing: -0.5px;
+    }
+
+    .projectDescription {
+        font-size: 0.8rem;
+        left: 0;
+        max-width: 100%;
+        margin-bottom: 0;
+        line-height: 1.5;
+    }
+
+    .navArrow {
+        width: 32px;
+        height: 32px;
+        top: 50%;
+        transition: none;
+        transform: translateY(-50%);
+    }
+
+    .navArrow:hover {
+        transform: translateY(-50%);
+    }
+
+    .slidingButton {
+        width: 20px;
+        height: 20px;
+    }
+
+    .navPrev {
+        left: -2rem;
+    }
+
+    .navNext {
+        right: -2rem;
+    }
+
+    .projectDots {
+        margin-top: 1.5rem;
+        gap: 0.5rem;
+        order: 4;
+    }
+
+    .dot {
+        width: 6px;
+        height: 6px;
+    }
+
+    .dotActive {
+        width: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .projects {
+        padding: 2.5rem 1.875rem;
+        margin: 0.5rem 0;
+        border-radius: 12px;
+    }
+
+    .projectsHeader {
+        margin-bottom: 1.25rem;
+    }
+
+    .sectionLabel {
+        font-size: 0.7rem;
+    }
+
+    .headerLine {
+        width: 110px;
+        top: 10px;
+    }
+
+    .projectIntro {
+        font-size: 0.75rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .projectTitle {
+        font-size: 3rem;
+    }
+
+    .projectDescription {
+        font-size: 0.75rem;
+    }
+
+    .projectImage {
+        aspect-ratio: 1 / 1;
+        min-height: auto;
+        height: auto;
+    }
+
+    .projectImageContainer {
+        margin-bottom: 2rem;
+    }
+
+    .navArrow {
+        top: 30%;
+        transform: translateY(0);
+        width: 24px;
+        height: 24px;
+        transition: none;
+    }
+
+    .navArrow:hover {
+        transform: translateY(0);
+    }
+
+    .navPrev {
+        left: -2rem;
+    }
+
+    .navNext {
+        right: -2rem;
+    }
+
+    .slidingButton {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+/* Media Queries */
+@media (min-width: 640px) {
+    .projects {
+        padding: 5rem 0;
+    }
+
+    .projectsContainer {
+        padding: 0 2rem;
+    }
+
+    .projectTitle {
+        font-size: 3rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .projectsContent {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+
+    .projectInfo {
+        order: 0;
+        max-width: 400px;
+    }
+
+    .projectIntro {
+        text-align: left;
+    }
+
+    .projectShowcase {
+        align-items: flex-start;
+        text-align: left;
+        margin-bottom: 0;
+    }
+
+    .projectImageContainer {
+        order: 0;
+        max-width: 100%;
+    }
+
+    .navPrev {
+        left: -1.5rem;
+    }
+
+    .navNext {
+        right: -1.5rem;
+    }
+
+    .projectDots {
+        position: absolute;
+        bottom: -2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        margin-top: 0;
+    }
+}
+
+@media (min-width: 1024px) {
+    .projects {
+        padding: 6rem 0;
+    }
+
+    .projectsContainer {
+        padding: 0 3rem;
+    }
+
+    .projectsHeader {
+        margin-bottom: 3rem;
+        gap: 1.5rem;
+    }
+
+    .headerLine {
+        flex: 0 0 80px;
+    }
+
+    .projectsContent {
+        grid-template-columns: 0.8fr 1.2fr;
+    }
+
+    .projectIntro {
+        font-size: 0.875rem;
+        margin-bottom: 3rem;
+    }
+
+    .projectTitle {
+        font-size: 5.5rem;
+        line-height: 0.9;
+        letter-spacing: -2px;
+    }
+
+    .projectDescription {
+        max-width: 380px;
+    }
+
+    .projectImageContainer {
+        padding: 4px;
+    }
+
+    .navArrow {
+        width: 48px;
+        height: 48px;
+        transition: none;
+    }
+
+    .navArrow:hover {
+        transform: translateY(-50%);
+    }
+
+    .navPrev {
+        left: -4rem;
+    }
+
+    .navNext {
+        right: -4rem;
+    }
+}
+/* Tighter spacing between intro text and project title */
+.projectIntroContainer {
+  margin-bottom: 0.1rem !important;
+}
+
+.projectIntro {
+  margin: -0.5rem 0 0 0 !important;
+  line-height: 1.4;
+}
+
+/* For large screens, keep it slightly balanced */
+@media (min-width: 1024px) {
+  .projectIntroContainer {
+    margin-bottom: 0.2rem !important;
+  }
+  .projectIntro {
+    margin: -0.4rem 0 0 0 !important;
+  }
+}
+/* Fix overlap between intro paragraph and image on mobile */
+@media (max-width: 768px) {
+  .projectsContent {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch !important;
+  }
+
+  .projectInfo {
+    order: 1;
+    margin-bottom: 1rem; /* add gap below intro */
+  }
+
+  .projectImageContainer {
+    order: 2;
+    margin-top: 0.5rem; /* ensure image doesn't overlap text */
+  }
+
+  .projectIntro,
+  .projectIntroContainer {
+    margin-bottom: 0.75rem !important;
+  }
+}
